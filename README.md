@@ -1,6 +1,9 @@
 # Two Unreported Betelgeuse-Like Great Dimmings in Confirmed Red Supergiants (M33 & LMC)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25243217.svg)](https://doi.org/10.5281/zenodo.25243217)
+
 **Status:** Independently checked (`CLEAN_ROOM` blind referee verdict: `ACCEPT_WITH_EDITS`, all edits applied; not peer-reviewed).
+**Zenodo Archive:** Version DOI [`10.5281/zenodo.25243217`](https://doi.org/10.5281/zenodo.25243217) | Concept DOI [`10.5281/zenodo.25243216`](https://doi.org/10.5281/zenodo.25243216)
 
 > **Disclosure:** Directed by Ricardo Pinho; analysis and blind referee check conducted with AI agents (Gemini / Antigravity). Not peer-reviewed.
 
